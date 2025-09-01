@@ -1,7 +1,11 @@
 package main
 
-import "github.com/parthsali/cly/cmd"
+import (
+	"github.com/parthsali/cly/cmd"
+)
 
 func main() {
+	
 	cmd.Execute()
+	
 }

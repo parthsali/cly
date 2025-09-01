@@ -3,14 +3,15 @@ package cmd
 import (
 	"os"
 
+	"github.com/parthsali/cly/internal/console"
 	"github.com/spf13/cobra"
 )
 
 // rootCmd represents the base command when called without any subcommands
 var rootCmd = &cobra.Command{
 	Use:   "cly",
-	Short: "cly — your local-first, CLI-native code assistant",
-	Long: `cly is a compact, developer-focused command-line tool that helps you ask questions, design systems, generate and debug code, and build searchable knowledge from your repositories — all using local LLMs (via Ollama) and local vector search. It is intentionally built to feel like a traditional Unix tool: fast to type, scriptable, and predictable, while providing modern RAG and agent features for real engineering workflows.
+	Short: console.InfoBold("cly — your local-first, CLI-native code assistant"),
+	Long: console.InfoNormal(`cly is a compact, developer-focused command-line tool that helps you ask questions, design systems, generate and debug code, and build searchable knowledge from your repositories — all using local LLMs (via Ollama) and local vector search. It is intentionally built to feel like a traditional Unix tool: fast to type, scriptable, and predictable, while providing modern RAG and agent features for real engineering workflows.
 
 Philosophy
   • Local-first & private: models, embeddings, and indexes live on your machine by default. No cloud lock-in.
@@ -83,7 +84,7 @@ Contributing & feedback
   • cly is intended to be small, testable, and hackable. Contributions that improve UX, make defaults safer, or add robust instrumentation are most welcome. See CONTRIBUTING.md for coding standards and release guidelines.
 
 For complete command reference and examples, run:
-  cly help`,
+  cly help`),
 	// Uncomment the following line if your bare application
 	// has an action associated with it:
 	// Run: func(cmd *cobra.Command, args []string) { },
