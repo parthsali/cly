@@ -3,6 +3,7 @@ module github.com/parthsali/cly
 go 1.24.5
 
 require (
+	github.com/DataIntelligenceCrew/go-faiss v0.2.0 // indirect
 	github.com/fatih/color v1.18.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
